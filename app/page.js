@@ -55,7 +55,7 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Rudra+Collection+Railway+Station+Rd+Rishikesh&destination_place_id=ChIJF0JRlGsXCTkRUPV1i4fuKI0",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/rudra_collectionrishikesh?bqrl=MXJ4YXdmM2Y1bDAyZQ==",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
